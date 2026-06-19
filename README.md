@@ -96,7 +96,7 @@
 
 
 
-### 👁️ Enderman Anti-Griefing
+19. ### 👁️ Enderman Anti-Griefing
 - Endermen can no longer pick up blocks from the world
 - Keeps your terrain intact without disabling mob griefing entirely
 
