@@ -1,9 +1,5 @@
 # Just Tweaks
 
-A multi-loader Minecraft mod (Fabric / Forge / NeoForge) targeting **Minecraft 26.1.2** with a collection of small quality-of-life tweaks.
-
----
-
 ## Features
 
 1. ### 🌾 Right-Click Harvest & Auto-Replant
@@ -113,33 +109,6 @@ A multi-loader Minecraft mod (Fabric / Forge / NeoForge) targeting **Minecraft 2
 - Java **25**
 - Gradle **9.5.1**
 
-### Build
-```bash
-.\gradlew.bat build              # Build all loaders
-.\gradlew.bat :fabric:build      # Build Fabric only
-.\gradlew.bat :forge:build       # Build Forge only
-.\gradlew.bat :neoforge:build    # Build NeoForge only
-```
-
-### Run
-```bash
-.\gradlew.bat :fabric:runClient
-.\gradlew.bat :forge:runClient
-.\gradlew.bat :neoforge:runClient
-```
-
----
-
-## Project Structure
-```
-├── common/          Shared code (blocks, items, entities, mixin interfaces)
-├── fabric/          Fabric loader entrypoint + fabric.mod.json
-├── forge/           Forge loader entrypoint + mods.toml
-├── neoforge/        NeoForge loader entrypoint + neoforge.mods.toml
-├── build.gradle     Root config (Java 25, repos, subproject config)
-├── settings.gradle  Multi-project + plugin management
-└── gradle.properties  Version pins
-```
 
 ## Technical Notes
 - Uses Mojang official mappings (unobfuscated in 26.1.2)
